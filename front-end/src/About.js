@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from "react";
 
 
-const aboutUs = () => {
+const About = () => {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    fetch("http://localhost:5002/aboutUs") 
+    fetch("http://localhost:5002/about") 
       .then((res) => res.json())
       .then(setData)
       .catch(console.error);
@@ -14,7 +14,7 @@ const aboutUs = () => {
   if (!data) return <p>Loading...</p>;
 
   return (
-    <div className="aboutUs">
+    <div className="About">
       <h1>{data.name}</h1>
       {data.description.map((desc, i) => (
         <p key={i}>{desc}</p>
@@ -30,4 +30,4 @@ const aboutUs = () => {
   );
 };
 
-export default aboutUs;
+export default About;

@@ -79,7 +79,7 @@ app.post('/messages/save', async (req, res) => {
   }
 })
 
-app.get("/aboutUs", (req, res) => {
+app.get("/about", (req, res) => {
   res.json({
     name: "Ajok Thon",
     bio: `Hi! I’m a senior Computer Science student at New York University who loves learning how technology can make everyday life better. 
